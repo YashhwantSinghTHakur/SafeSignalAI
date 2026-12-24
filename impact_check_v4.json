@@ -1,0 +1,213 @@
+{
+  "version": "traffic-impact-v4-7a85f8448f",
+  "v1": {
+    "n": 31639,
+    "accuracy": 0.6989158949397895,
+    "majority_accuracy": 0.6346597553652138,
+    "macro_f1": 0.5217553681249762,
+    "labels": [
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1156,
+        12752,
+        5925,
+        247
+      ],
+      [
+        346,
+        1699,
+        2445,
+        20
+      ],
+      [
+        7,
+        73,
+        53,
+        6916
+      ]
+    ],
+    "per_class": {
+      "Low": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Medium": {
+        "precision": 0.8779950426879648,
+        "recall": 0.6350597609561753,
+        "f1-score": 0.7370246214310484,
+        "support": 20080.0
+      },
+      "High": {
+        "precision": 0.2902766235308085,
+        "recall": 0.5421286031042128,
+        "f1-score": 0.3781025284156808,
+        "support": 4510.0
+      },
+      "Critical": {
+        "precision": 0.9628289015731588,
+        "recall": 0.9811320754716981,
+        "f1-score": 0.971894322653176,
+        "support": 7049.0
+      }
+    },
+    "under": 3334,
+    "over": 6192,
+    "under_by_2plus": 426,
+    "over_by_2plus": 247,
+    "mae": 0.32257656689528746,
+    "critical_missed": 133
+  },
+  "v3": {
+    "n": 31639,
+    "accuracy": 0.781883118935491,
+    "majority_accuracy": 0.6346597553652138,
+    "macro_f1": 0.5294653827427982,
+    "labels": [
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        48,
+        16258,
+        3457,
+        317
+      ],
+      [
+        14,
+        2918,
+        1544,
+        34
+      ],
+      [
+        0,
+        84,
+        29,
+        6936
+      ]
+    ],
+    "per_class": {
+      "Low": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Medium": {
+        "precision": 0.8441329179646937,
+        "recall": 0.8096613545816733,
+        "f1-score": 0.8265378749364515,
+        "support": 20080.0
+      },
+      "High": {
+        "precision": 0.3069582504970179,
+        "recall": 0.34235033259423503,
+        "f1-score": 0.32368972746331237,
+        "support": 4510.0
+      },
+      "Critical": {
+        "precision": 0.9518320296418279,
+        "recall": 0.9839693573556533,
+        "f1-score": 0.9676339285714286,
+        "support": 7049.0
+      }
+    },
+    "under": 3093,
+    "over": 3808,
+    "under_by_2plus": 98,
+    "over_by_2plus": 317,
+    "mae": 0.23123360409621038,
+    "critical_missed": 113
+  },
+  "current": {
+    "n": 31639,
+    "accuracy": 0.7770789215841208,
+    "majority_accuracy": 0.6346597553652138,
+    "macro_f1": 0.5324352993020198,
+    "labels": [
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        46,
+        15957,
+        3808,
+        269
+      ],
+      [
+        14,
+        2791,
+        1693,
+        12
+      ],
+      [
+        0,
+        80,
+        33,
+        6936
+      ]
+    ],
+    "per_class": {
+      "Low": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Medium": {
+        "precision": 0.8475143403441683,
+        "recall": 0.7946713147410358,
+        "f1-score": 0.8202426236249615,
+        "support": 20080.0
+      },
+      "High": {
+        "precision": 0.30592699674737983,
+        "recall": 0.3753880266075388,
+        "f1-score": 0.3371166865790522,
+        "support": 4510.0
+      },
+      "Critical": {
+        "precision": 0.9610641540806429,
+        "recall": 0.9839693573556533,
+        "f1-score": 0.9723818870040656,
+        "support": 7049.0
+      }
+    },
+    "under": 2964,
+    "over": 4089,
+    "under_by_2plus": 94,
+    "over_by_2plus": 269,
+    "mae": 0.23439426024842758,
+    "critical_missed": 113
+  }
+}

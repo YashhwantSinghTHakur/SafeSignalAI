@@ -1,0 +1,20 @@
+{
+  "version": "demo-1",
+  "approved": false,
+  "required": [
+    "Verify the location and direction against the original report.",
+    "Record which injury details are confirmed, uncertain or missing.",
+    "Check the proposed severity against local criteria."
+  ],
+  "topics": {
+    "Collision": "Verify the number of vehicles involved.",
+    "Stalled vehicle": "Confirm the reported vehicle position.",
+    "Road hazard": "Confirm the reported hazard and its extent.",
+    "Congestion": "Verify the reported extent of the queue."
+  },
+  "optional": [
+    "Document any reported lane restrictions.",
+    "Record weather or surface conditions if available.",
+    "Note conflicting accounts for follow-up."
+  ]
+}

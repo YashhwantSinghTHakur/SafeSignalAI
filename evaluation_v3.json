@@ -1,0 +1,680 @@
+{
+  "version": "traffic-impact-v3-7a85f8448f",
+  "sklearn": "1.9.0",
+  "source_rows": {
+    "US-Accidents": 64566,
+    "US-Congestion": 10562,
+    "Calgary": 26356
+  },
+  "category": {
+    "train": {
+      "Collision": 30535,
+      "Congestion": 6710,
+      "Stalled vehicle": 196,
+      "Road hazard": 186
+    },
+    "majority": "Collision",
+    "selection": {
+      "None": 0.9836710681781105,
+      "balanced": 0.993450841981517
+    },
+    "class_weight": "balanced",
+    "validation": {
+      "n": 8093,
+      "accuracy": 0.9997528728530829,
+      "majority_accuracy": 0.8111948597553441,
+      "macro_f1": 0.9934508419815169,
+      "labels": [
+        "Collision",
+        "Stalled vehicle",
+        "Road hazard",
+        "Congestion"
+      ],
+      "confusion_matrix": [
+        [
+          6564,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          36,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          40,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1451
+        ]
+      ],
+      "per_class": {
+        "Collision": {
+          "precision": 0.9998476770753999,
+          "recall": 0.9998476770753999,
+          "f1-score": 0.9998476770753999,
+          "support": 6565.0
+        },
+        "Stalled vehicle": {
+          "precision": 0.972972972972973,
+          "recall": 1.0,
+          "f1-score": 0.9863013698630136,
+          "support": 36.0
+        },
+        "Road hazard": {
+          "precision": 1.0,
+          "recall": 0.975609756097561,
+          "f1-score": 0.9876543209876543,
+          "support": 41.0
+        },
+        "Congestion": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1451.0
+        }
+      },
+      "by_source": {
+        "Calgary": {
+          "n": 400,
+          "accuracy": 0.9975
+        },
+        "US-Accidents": {
+          "n": 6242,
+          "accuracy": 0.9998397949375201
+        },
+        "US-Congestion": {
+          "n": 1451,
+          "accuracy": 1.0
+        }
+      }
+    },
+    "masked_test": {
+      "n": 8108,
+      "accuracy": 0.9975333004440059,
+      "majority_accuracy": 0.814997533300444,
+      "macro_f1": 0.9463273831084416,
+      "labels": [
+        "Collision",
+        "Stalled vehicle",
+        "Road hazard",
+        "Congestion"
+      ],
+      "confusion_matrix": [
+        [
+          6603,
+          5,
+          0,
+          0
+        ],
+        [
+          11,
+          40,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          41,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1404
+        ]
+      ],
+      "per_class": {
+        "Collision": {
+          "precision": 0.9977334542157752,
+          "recall": 0.9992433414043583,
+          "f1-score": 0.9984878270074097,
+          "support": 6608.0
+        },
+        "Stalled vehicle": {
+          "precision": 0.8888888888888888,
+          "recall": 0.7843137254901961,
+          "f1-score": 0.8333333333333334,
+          "support": 51.0
+        },
+        "Road hazard": {
+          "precision": 1.0,
+          "recall": 0.9111111111111111,
+          "f1-score": 0.9534883720930233,
+          "support": 45.0
+        },
+        "Congestion": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1404.0
+        }
+      }
+    },
+    "test": {
+      "n": 8108,
+      "accuracy": 0.9996299950666009,
+      "majority_accuracy": 0.814997533300444,
+      "macro_f1": 0.9918342522511561,
+      "labels": [
+        "Collision",
+        "Stalled vehicle",
+        "Road hazard",
+        "Congestion"
+      ],
+      "confusion_matrix": [
+        [
+          6607,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          51,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          43,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1404
+        ]
+      ],
+      "per_class": {
+        "Collision": {
+          "precision": 0.9996973823573915,
+          "recall": 0.9998486682808717,
+          "f1-score": 0.9997730195959749,
+          "support": 6608.0
+        },
+        "Stalled vehicle": {
+          "precision": 0.9807692307692307,
+          "recall": 1.0,
+          "f1-score": 0.9902912621359223,
+          "support": 51.0
+        },
+        "Road hazard": {
+          "precision": 1.0,
+          "recall": 0.9555555555555556,
+          "f1-score": 0.9772727272727273,
+          "support": 45.0
+        },
+        "Congestion": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1404.0
+        }
+      },
+      "by_source": {
+        "Calgary": {
+          "n": 431,
+          "accuracy": 0.9953596287703016
+        },
+        "US-Accidents": {
+          "n": 6273,
+          "accuracy": 0.9998405866411605
+        },
+        "US-Congestion": {
+          "n": 1404,
+          "accuracy": 1.0
+        }
+      }
+    }
+  },
+  "severity": {
+    "train": {
+      "Medium": 24967,
+      "High": 3137,
+      "Critical": 1779,
+      "Low": 621
+    },
+    "majority": "Medium",
+    "selection": {
+      "selected": {
+        "algorithm": "LogisticRegression",
+        "params": {
+          "C": 0.25,
+          "class_weight": null
+        },
+        "multipliers": {
+          "Low": 2,
+          "Medium": 1,
+          "High": 2.5,
+          "Critical": 16
+        },
+        "accuracy": 0.8293947248056106,
+        "macro_f1": 0.6276411774355597,
+        "high_recall": 0.3794642857142857,
+        "low_recall": 0.35714285714285715,
+        "critical_recall": 0.9278074866310161,
+        "critical_precision": 0.7024291497975709,
+        "critical_missed": 27,
+        "false_critical": 147
+      },
+      "validation_candidates": [
+        {
+          "algorithm": "ComplementNB",
+          "params": {
+            "alpha": 0.1
+          },
+          "multipliers": {
+            "Low": 2,
+            "Medium": 1,
+            "High": 1.5,
+            "Critical": 2
+          },
+          "accuracy": 0.6685470346089343,
+          "macro_f1": 0.5599007233836196,
+          "high_recall": 0.8348214285714286,
+          "low_recall": 0.5714285714285714,
+          "critical_recall": 0.893048128342246,
+          "critical_precision": 0.5808695652173913,
+          "critical_missed": 40,
+          "false_critical": 241
+        },
+        {
+          "algorithm": "ComplementNB",
+          "params": {
+            "alpha": 1.0
+          },
+          "multipliers": {
+            "Low": 1,
+            "Medium": 1,
+            "High": 0.75,
+            "Critical": 1
+          },
+          "accuracy": 0.6600091477359353,
+          "macro_f1": 0.5630741549212038,
+          "high_recall": 0.8928571428571429,
+          "low_recall": 0.5793650793650794,
+          "critical_recall": 0.8850267379679144,
+          "critical_precision": 0.6129629629629629,
+          "critical_missed": 43,
+          "false_critical": 209
+        },
+        {
+          "algorithm": "LogisticRegression",
+          "params": {
+            "C": 0.25,
+            "class_weight": null
+          },
+          "multipliers": {
+            "Low": 2,
+            "Medium": 1,
+            "High": 2.5,
+            "Critical": 16
+          },
+          "accuracy": 0.8293947248056106,
+          "macro_f1": 0.6276411774355597,
+          "high_recall": 0.3794642857142857,
+          "low_recall": 0.35714285714285715,
+          "critical_recall": 0.9278074866310161,
+          "critical_precision": 0.7024291497975709,
+          "critical_missed": 27,
+          "false_critical": 147
+        },
+        {
+          "algorithm": "LogisticRegression",
+          "params": {
+            "C": 0.25,
+            "class_weight": "balanced"
+          },
+          "multipliers": {
+            "Low": 0.1,
+            "Medium": 1,
+            "High": 0.1,
+            "Critical": 2
+          },
+          "accuracy": 0.8525689891751791,
+          "macro_f1": 0.5550615831957734,
+          "high_recall": 0.08333333333333333,
+          "low_recall": 0.38095238095238093,
+          "critical_recall": 0.9331550802139037,
+          "critical_precision": 0.6232142857142857,
+          "critical_missed": 25,
+          "false_critical": 211
+        },
+        {
+          "algorithm": "LogisticRegression",
+          "params": {
+            "C": 2,
+            "class_weight": null
+          },
+          "multipliers": {
+            "Low": 2,
+            "Medium": 1,
+            "High": 1,
+            "Critical": 32
+          },
+          "accuracy": 0.8394572343345023,
+          "macro_f1": 0.5805453844665943,
+          "high_recall": 0.21428571428571427,
+          "low_recall": 0.36507936507936506,
+          "critical_recall": 0.93048128342246,
+          "critical_precision": 0.5829145728643216,
+          "critical_missed": 26,
+          "false_critical": 249
+        },
+        {
+          "algorithm": "LogisticRegression",
+          "params": {
+            "C": 2,
+            "class_weight": "balanced"
+          },
+          "multipliers": {
+            "Low": 0.1,
+            "Medium": 1,
+            "High": 0.1,
+            "Critical": 2
+          },
+          "accuracy": 0.8534837627687147,
+          "macro_f1": 0.5845486783383804,
+          "high_recall": 0.15178571428571427,
+          "low_recall": 0.373015873015873,
+          "critical_recall": 0.9171122994652406,
+          "critical_precision": 0.6778656126482213,
+          "critical_missed": 31,
+          "false_critical": 163
+        },
+        {
+          "algorithm": "LogisticRegression",
+          "params": {
+            "C": 12,
+            "class_weight": null
+          },
+          "multipliers": {
+            "Low": 1,
+            "Medium": 1,
+            "High": 0.25,
+            "Critical": 32
+          },
+          "accuracy": 0.8420490928495198,
+          "macro_f1": 0.5531708859830332,
+          "high_recall": 0.13690476190476192,
+          "low_recall": 0.30158730158730157,
+          "critical_recall": 0.9144385026737968,
+          "critical_precision": 0.6129032258064516,
+          "critical_missed": 32,
+          "false_critical": 216
+        },
+        {
+          "algorithm": "LogisticRegression",
+          "params": {
+            "C": 12,
+            "class_weight": "balanced"
+          },
+          "multipliers": {
+            "Low": 0.1,
+            "Medium": 1,
+            "High": 0.1,
+            "Critical": 16
+          },
+          "accuracy": 0.8289373380088428,
+          "macro_f1": 0.5521090961956003,
+          "high_recall": 0.19345238095238096,
+          "low_recall": 0.3333333333333333,
+          "critical_recall": 0.9278074866310161,
+          "critical_precision": 0.5354938271604939,
+          "critical_missed": 27,
+          "false_critical": 301
+        },
+        {
+          "algorithm": "HistGradientBoosting",
+          "params": {
+            "max_leaf_nodes": 8,
+            "class_weight": null
+          },
+          "multipliers": {
+            "Low": 4,
+            "Medium": 1,
+            "High": 2,
+            "Critical": 32
+          },
+          "accuracy": 0.8391523098033237,
+          "macro_f1": 0.5405088817519521,
+          "high_recall": 0.09077380952380952,
+          "low_recall": 0.35714285714285715,
+          "critical_recall": 0.9385026737967914,
+          "critical_precision": 0.6212389380530974,
+          "critical_missed": 23,
+          "false_critical": 214
+        },
+        {
+          "algorithm": "HistGradientBoosting",
+          "params": {
+            "max_leaf_nodes": 8,
+            "class_weight": "balanced"
+          },
+          "multipliers": {
+            "Low": 0.1,
+            "Medium": 1,
+            "High": 0.25,
+            "Critical": 2
+          },
+          "accuracy": 0.8437261777710017,
+          "macro_f1": 0.5526117010058182,
+          "high_recall": 0.08928571428571429,
+          "low_recall": 0.373015873015873,
+          "critical_recall": 0.9331550802139037,
+          "critical_precision": 0.6462962962962963,
+          "critical_missed": 25,
+          "false_critical": 191
+        },
+        {
+          "algorithm": "HistGradientBoosting",
+          "params": {
+            "max_leaf_nodes": 24,
+            "class_weight": null
+          },
+          "multipliers": {
+            "Low": 2,
+            "Medium": 1,
+            "High": 1.5,
+            "Critical": 12
+          },
+          "accuracy": 0.8534837627687147,
+          "macro_f1": 0.5509434171449075,
+          "high_recall": 0.08333333333333333,
+          "low_recall": 0.2857142857142857,
+          "critical_recall": 0.9251336898395722,
+          "critical_precision": 0.7090163934426229,
+          "critical_missed": 28,
+          "false_critical": 142
+        },
+        {
+          "algorithm": "HistGradientBoosting",
+          "params": {
+            "max_leaf_nodes": 24,
+            "class_weight": "balanced"
+          },
+          "multipliers": {
+            "Low": 0.1,
+            "Medium": 1,
+            "High": 0.1,
+            "Critical": 2
+          },
+          "accuracy": 0.843878640036591,
+          "macro_f1": 0.5097468456261627,
+          "high_recall": 0.01636904761904762,
+          "low_recall": 0.373015873015873,
+          "critical_recall": 0.93048128342246,
+          "critical_precision": 0.5958904109589042,
+          "critical_missed": 26,
+          "false_critical": 236
+        }
+      ],
+      "decisions_per_candidate": 840
+    },
+    "validation": {
+      "n": 6559,
+      "accuracy": 0.8293947248056106,
+      "majority_accuracy": 0.8213142247293794,
+      "macro_f1": 0.6276411774355597,
+      "labels": [
+        "Low",
+        "Medium",
+        "High",
+        "Critical"
+      ],
+      "confusion_matrix": [
+        [
+          45,
+          71,
+          6,
+          4
+        ],
+        [
+          25,
+          4793,
+          439,
+          130
+        ],
+        [
+          6,
+          398,
+          255,
+          13
+        ],
+        [
+          1,
+          15,
+          11,
+          347
+        ]
+      ],
+      "per_class": {
+        "Low": {
+          "precision": 0.5844155844155844,
+          "recall": 0.35714285714285715,
+          "f1-score": 0.4433497536945813,
+          "support": 126.0
+        },
+        "Medium": {
+          "precision": 0.9082812203903733,
+          "recall": 0.8897345461295711,
+          "f1-score": 0.8989122280570142,
+          "support": 5387.0
+        },
+        "High": {
+          "precision": 0.35864978902953587,
+          "recall": 0.3794642857142857,
+          "f1-score": 0.368763557483731,
+          "support": 672.0
+        },
+        "Critical": {
+          "precision": 0.7024291497975709,
+          "recall": 0.9278074866310161,
+          "f1-score": 0.7995391705069125,
+          "support": 374.0
+        }
+      },
+      "under": 456,
+      "over": 663,
+      "under_by_2plus": 22,
+      "over_by_2plus": 140,
+      "mae": 0.1960664735477969,
+      "critical_missed": 27,
+      "by_source": {
+        "US-Accidents": {
+          "n": 6559,
+          "accuracy": 0.8293947248056106
+        }
+      }
+    },
+    "test": {
+      "n": 6619,
+      "accuracy": 0.8255023417434658,
+      "majority_accuracy": 0.8162864481039432,
+      "macro_f1": 0.6036116465897593,
+      "labels": [
+        "Low",
+        "Medium",
+        "High",
+        "Critical"
+      ],
+      "confusion_matrix": [
+        [
+          29,
+          65,
+          11,
+          2
+        ],
+        [
+          32,
+          4783,
+          453,
+          135
+        ],
+        [
+          11,
+          399,
+          308,
+          7
+        ],
+        [
+          1,
+          22,
+          17,
+          344
+        ]
+      ],
+      "per_class": {
+        "Low": {
+          "precision": 0.3972602739726027,
+          "recall": 0.27102803738317754,
+          "f1-score": 0.32222222222222224,
+          "support": 107.0
+        },
+        "Medium": {
+          "precision": 0.9077623837540331,
+          "recall": 0.8852489357764205,
+          "f1-score": 0.8963643178410795,
+          "support": 5403.0
+        },
+        "High": {
+          "precision": 0.39036755386565275,
+          "recall": 0.42482758620689653,
+          "f1-score": 0.40686922060766184,
+          "support": 725.0
+        },
+        "Critical": {
+          "precision": 0.7049180327868853,
+          "recall": 0.8958333333333334,
+          "f1-score": 0.7889908256880734,
+          "support": 384.0
+        }
+      },
+      "under": 482,
+      "over": 673,
+      "under_by_2plus": 34,
+      "over_by_2plus": 148,
+      "mae": 0.20244749962229944,
+      "critical_missed": 40,
+      "by_source": {
+        "US-Accidents": {
+          "n": 6619,
+          "accuracy": 0.8255023417434658
+        }
+      }
+    }
+  }
+}

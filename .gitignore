@@ -1,0 +1,13 @@
+.deps/
+.venv/
+__pycache__/
+*.sqlite*
+.pytest_cache/
+.env
+*.log
+us_*.csv
+calgary.csv
+congestion.csv
+traffic.joblib
+traffic_v3.joblib
+traffic_v4.joblib

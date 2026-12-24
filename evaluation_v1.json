@@ -1,0 +1,409 @@
+{
+  "version": "traffic-tfidf-v1-7a85f8448f",
+  "sklearn": "1.9.0",
+  "source_rows": {
+    "US-Accidents": 64566,
+    "US-Congestion": 10562,
+    "Calgary": 26356
+  },
+  "category": {
+    "train": {
+      "Collision": 30535,
+      "Congestion": 6710,
+      "Stalled vehicle": 196,
+      "Road hazard": 186
+    },
+    "majority": "Collision",
+    "selection": {
+      "None": 0.9836710681781105,
+      "balanced": 0.993450841981517
+    },
+    "class_weight": "balanced",
+    "validation": {
+      "n": 8093,
+      "accuracy": 0.9997528728530829,
+      "majority_accuracy": 0.8111948597553441,
+      "macro_f1": 0.9934508419815169,
+      "labels": [
+        "Collision",
+        "Stalled vehicle",
+        "Road hazard",
+        "Congestion"
+      ],
+      "confusion_matrix": [
+        [
+          6564,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          36,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          40,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1451
+        ]
+      ],
+      "per_class": {
+        "Collision": {
+          "precision": 0.9998476770753999,
+          "recall": 0.9998476770753999,
+          "f1-score": 0.9998476770753999,
+          "support": 6565.0
+        },
+        "Stalled vehicle": {
+          "precision": 0.972972972972973,
+          "recall": 1.0,
+          "f1-score": 0.9863013698630136,
+          "support": 36.0
+        },
+        "Road hazard": {
+          "precision": 1.0,
+          "recall": 0.975609756097561,
+          "f1-score": 0.9876543209876543,
+          "support": 41.0
+        },
+        "Congestion": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1451.0
+        }
+      },
+      "by_source": {
+        "Calgary": {
+          "n": 400,
+          "accuracy": 0.9975
+        },
+        "US-Accidents": {
+          "n": 6242,
+          "accuracy": 0.9998397949375201
+        },
+        "US-Congestion": {
+          "n": 1451,
+          "accuracy": 1.0
+        }
+      }
+    },
+    "masked_test": {
+      "n": 8108,
+      "accuracy": 0.9975333004440059,
+      "majority_accuracy": 0.814997533300444,
+      "macro_f1": 0.9463273831084416,
+      "labels": [
+        "Collision",
+        "Stalled vehicle",
+        "Road hazard",
+        "Congestion"
+      ],
+      "confusion_matrix": [
+        [
+          6603,
+          5,
+          0,
+          0
+        ],
+        [
+          11,
+          40,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          41,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1404
+        ]
+      ],
+      "per_class": {
+        "Collision": {
+          "precision": 0.9977334542157752,
+          "recall": 0.9992433414043583,
+          "f1-score": 0.9984878270074097,
+          "support": 6608.0
+        },
+        "Stalled vehicle": {
+          "precision": 0.8888888888888888,
+          "recall": 0.7843137254901961,
+          "f1-score": 0.8333333333333334,
+          "support": 51.0
+        },
+        "Road hazard": {
+          "precision": 1.0,
+          "recall": 0.9111111111111111,
+          "f1-score": 0.9534883720930233,
+          "support": 45.0
+        },
+        "Congestion": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1404.0
+        }
+      }
+    },
+    "test": {
+      "n": 8108,
+      "accuracy": 0.9996299950666009,
+      "majority_accuracy": 0.814997533300444,
+      "macro_f1": 0.9918342522511561,
+      "labels": [
+        "Collision",
+        "Stalled vehicle",
+        "Road hazard",
+        "Congestion"
+      ],
+      "confusion_matrix": [
+        [
+          6607,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          51,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          43,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1404
+        ]
+      ],
+      "per_class": {
+        "Collision": {
+          "precision": 0.9996973823573915,
+          "recall": 0.9998486682808717,
+          "f1-score": 0.9997730195959749,
+          "support": 6608.0
+        },
+        "Stalled vehicle": {
+          "precision": 0.9807692307692307,
+          "recall": 1.0,
+          "f1-score": 0.9902912621359223,
+          "support": 51.0
+        },
+        "Road hazard": {
+          "precision": 1.0,
+          "recall": 0.9555555555555556,
+          "f1-score": 0.9772727272727273,
+          "support": 45.0
+        },
+        "Congestion": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1404.0
+        }
+      },
+      "by_source": {
+        "Calgary": {
+          "n": 431,
+          "accuracy": 0.9953596287703016
+        },
+        "US-Accidents": {
+          "n": 6273,
+          "accuracy": 0.9998405866411605
+        },
+        "US-Congestion": {
+          "n": 1404,
+          "accuracy": 1.0
+        }
+      }
+    }
+  },
+  "severity": {
+    "train": {
+      "Medium": 24967,
+      "High": 3137,
+      "Critical": 1779,
+      "Low": 621
+    },
+    "majority": "Medium",
+    "selection": {
+      "None": 0.5932644032983613,
+      "balanced": 0.5987186143239882
+    },
+    "class_weight": "balanced",
+    "validation": {
+      "n": 6559,
+      "accuracy": 0.7658179600548864,
+      "majority_accuracy": 0.8213142247293794,
+      "macro_f1": 0.5987186143239881,
+      "labels": [
+        "Low",
+        "Medium",
+        "High",
+        "Critical"
+      ],
+      "confusion_matrix": [
+        [
+          64,
+          34,
+          28,
+          0
+        ],
+        [
+          166,
+          4213,
+          901,
+          107
+        ],
+        [
+          42,
+          215,
+          408,
+          7
+        ],
+        [
+          2,
+          14,
+          20,
+          338
+        ]
+      ],
+      "per_class": {
+        "Low": {
+          "precision": 0.23357664233576642,
+          "recall": 0.5079365079365079,
+          "f1-score": 0.32,
+          "support": 126.0
+        },
+        "Medium": {
+          "precision": 0.94124218051832,
+          "recall": 0.7820679413402636,
+          "f1-score": 0.8543039643110616,
+          "support": 5387.0
+        },
+        "High": {
+          "precision": 0.3006632277081798,
+          "recall": 0.6071428571428571,
+          "f1-score": 0.4021685559388862,
+          "support": 672.0
+        },
+        "Critical": {
+          "precision": 0.7477876106194691,
+          "recall": 0.9037433155080213,
+          "f1-score": 0.8184019370460048,
+          "support": 374.0
+        }
+      },
+      "under": 459,
+      "over": 1077,
+      "under_by_2plus": 58,
+      "over_by_2plus": 135,
+      "mae": 0.26391218173502057,
+      "critical_missed": 36,
+      "by_source": {
+        "US-Accidents": {
+          "n": 6559,
+          "accuracy": 0.7658179600548864
+        }
+      }
+    },
+    "test": {
+      "n": 6619,
+      "accuracy": 0.7514730321800877,
+      "majority_accuracy": 0.8162864481039432,
+      "macro_f1": 0.5831747382650869,
+      "labels": [
+        "Low",
+        "Medium",
+        "High",
+        "Critical"
+      ],
+      "confusion_matrix": [
+        [
+          54,
+          33,
+          18,
+          2
+        ],
+        [
+          186,
+          4134,
+          973,
+          110
+        ],
+        [
+          42,
+          229,
+          449,
+          5
+        ],
+        [
+          2,
+          21,
+          24,
+          337
+        ]
+      ],
+      "per_class": {
+        "Low": {
+          "precision": 0.19014084507042253,
+          "recall": 0.5046728971962616,
+          "f1-score": 0.27621483375959077,
+          "support": 107.0
+        },
+        "Medium": {
+          "precision": 0.9359293638215984,
+          "recall": 0.7651304830649639,
+          "f1-score": 0.8419551934826884,
+          "support": 5403.0
+        },
+        "High": {
+          "precision": 0.30669398907103823,
+          "recall": 0.6193103448275862,
+          "f1-score": 0.4102329830973047,
+          "support": 725.0
+        },
+        "Critical": {
+          "precision": 0.7422907488986784,
+          "recall": 0.8776041666666666,
+          "f1-score": 0.8042959427207638,
+          "support": 384.0
+        }
+      },
+      "under": 504,
+      "over": 1141,
+      "under_by_2plus": 65,
+      "over_by_2plus": 130,
+      "mae": 0.27859193231605983,
+      "critical_missed": 47,
+      "by_source": {
+        "US-Accidents": {
+          "n": 6619,
+          "accuracy": 0.7514730321800877
+        }
+      }
+    }
+  }
+}
